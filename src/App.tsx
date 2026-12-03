@@ -1,5 +1,6 @@
 import Nav from "./components/Nav";
 import Hero from "./components/Hero";
+import PracticeSheet from "./components/PracticeSheet";
 import FeaturedWork from "./components/FeaturedWork";
 import Experience from "./components/Experience";
 import OpenProjects from "./components/OpenProjects";
@@ -15,7 +16,10 @@ export default function App() {
       </a>
       <Nav />
       <main>
-        <Hero />
+        <div className="intro">
+          <Hero />
+          <PracticeSheet />
+        </div>
         <FeaturedWork />
         <Experience />
         <OpenProjects />

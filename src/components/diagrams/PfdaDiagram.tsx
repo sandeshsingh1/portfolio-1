@@ -16,8 +16,8 @@ export default function PfdaDiagram() {
             width={110}
             height={44}
             fill="none"
-            stroke={box.accent ? "var(--accent)" : "currentColor"}
-            strokeWidth="1"
+            stroke="currentColor"
+            strokeWidth={box.accent ? 1.5 : 1}
           />
           <text
             x={box.x + 55}
@@ -25,7 +25,7 @@ export default function PfdaDiagram() {
             textAnchor="middle"
             fontFamily="var(--font-mono), monospace"
             fontSize="11"
-            fill={box.accent ? "var(--accent)" : "currentColor"}
+            fill="currentColor"
           >
             {box.label}
           </text>

@@ -5,7 +5,7 @@ export default function OpenProjects() {
     <section className="section" id="projects">
       <div className="shell">
         <span className="section-label">[03] Projects</span>
-        <h2 className="section__title">Public engineering</h2>
+        <h2 className="section__title">Apps and sites</h2>
         <table className="project-table">
           <thead>
             <tr>
@@ -21,10 +21,12 @@ export default function OpenProjects() {
                 <td className="project-table__name">{project.name}</td>
                 <td className="project-table__desc">{project.description}</td>
                 <td className="project-table__stack">{project.stack}</td>
-                <td>
-                  <a href={project.href} target="_blank" rel="noreferrer">
-                    {project.linkLabel} ↗
-                  </a>
+                <td className="project-table__links">
+                  {project.links.map((link) => (
+                    <a key={link.href} href={link.href} target="_blank" rel="noreferrer">
+                      {link.label} ↗
+                    </a>
+                  ))}
                 </td>
               </tr>
             ))}

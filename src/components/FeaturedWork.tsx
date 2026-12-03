@@ -101,7 +101,11 @@ export default function FeaturedWork() {
     <section className="section" id="work">
       <div className="shell">
         <span className="section-label">[01] Work</span>
-        <h2 className="section__title">Architecture case studies</h2>
+        <h2 className="section__title">Product and agent systems</h2>
+        <p className="section__lede">
+          From TrueGradient. Company code stays private, so this is the architecture.
+          Public web and desktop apps are under Projects.
+        </p>
         <div>
           {featuredProjects.map((project, index) => (
             <CaseStudy key={project.id} project={project} index={index} />

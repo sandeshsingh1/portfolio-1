@@ -1,9 +1,10 @@
 export const profile = {
   name: "Sandesh",
   fullName: "Sandesh Singh",
-  role: "Systems & Agent Platform Engineer",
-  headline: "I build AI agents that explain their forecasts and ask before they act.",
-  subline: "React product surfaces, LangGraph agents, Node/TypeScript services.",
+  role: "Software Engineer",
+  headline: "I build web products, desktop apps, and AI systems.",
+  subline:
+    "Full-stack TypeScript for the product. Electron for local-first Mac and Windows apps. Agents when the product needs one.",
   github: "https://github.com/sandeshsingh1",
   linkedin: "https://www.linkedin.com/in/sandesh-singh-58605a378",
   email: "sandeshsingh201106@gmail.com",
@@ -14,9 +15,9 @@ export const experience = {
   company: "TrueGradient",
   role: "Software Engineering Intern",
   period: "Jun 2026 – Present",
-  stack: "React / Python · LangGraph / Node.js · TypeScript",
+  stack: "React / TypeScript · Node.js · LangGraph",
   impact:
-    "Shipped agent workflows, product UX, and supporting services end to end; company code is private, so work is shown as architecture case studies.",
+    "Shipped product surfaces, backend services, and agent workflows end to end. Company code is private, so that work is shown as architecture case studies.",
 };
 
 export type CaseSection = {
@@ -144,38 +145,101 @@ export const featuredProjects: FeaturedProject[] = [
   },
 ];
 
+export type ProjectLink = {
+  href: string;
+  label: string;
+};
+
 export type OpenProject = {
   name: string;
   description: string;
   stack: string;
-  href: string;
-  linkLabel: string;
+  links: ProjectLink[];
 };
 
+export type PracticeExample = {
+  label: string;
+  href?: string;
+};
+
+export type Practice = {
+  index: string;
+  title: string;
+  body: string;
+  note: string;
+  examples: PracticeExample[];
+};
+
+export const practices: Practice[] = [
+  {
+    index: "01",
+    title: "Full stack",
+    body: "Product sites and services, from the interface through the database and the deploy.",
+    note: "Next.js · React · Node · Postgres",
+    examples: [
+      { label: "Shala", href: "https://github.com/sandeshsingh1/school-website" },
+      { label: "Billing-Meter", href: "https://github.com/sandeshsingh1/Billing-Meter" },
+    ],
+  },
+  {
+    index: "02",
+    title: "Desktop apps",
+    body: "Local-first Mac and Windows apps. Files and history stay on the machine.",
+    note: "Electron · SQLite · .dmg / .exe",
+    examples: [
+      { label: "ShrinkBox", href: "https://github.com/sandeshsingh1/shrinkbox" },
+      { label: "Vault", href: "https://github.com/sandeshsingh1/vault" },
+    ],
+  },
+  {
+    index: "03",
+    title: "AI systems",
+    body: "Agents, evals, and speech when a product needs them. One part of the work, not the whole job.",
+    note: "LangGraph · HITL · Whisper",
+    examples: [{ label: "Planning agent" }, { label: "Query agent" }],
+  },
+];
+
 export const openProjects: OpenProject[] = [
+  {
+    name: "ShrinkBox",
+    description:
+      "Local-first desktop app that compresses, resizes, and converts images offline. Drag in files or folders, cap width and height without enlarging, export WebP, AVIF, JPEG, or PNG, and strip EXIF and GPS. Nothing is uploaded. Proprietary.",
+    stack: "Electron / Node.js / TypeScript",
+    links: [{ href: "https://github.com/sandeshsingh1/shrinkbox", label: "GitHub" }],
+  },
+  {
+    name: "Vault",
+    description:
+      "Local clipboard and snippet manager for macOS and Windows. Text and image history, snippets, screenshot OCR search, pins, and optional AES-256-GCM for sensitive text. No account, no telemetry, no cloud sync. Proprietary.",
+    stack: "Electron / SQLite / TypeScript / Vite",
+    links: [{ href: "https://github.com/sandeshsingh1/vault", label: "GitHub" }],
+  },
   {
     name: "Shala — School Website",
     description:
       "End-to-end school marketing site and admin: Next.js, Payload CMS, Postgres, role-based portals.",
     stack: "Next.js / Payload CMS / PostgreSQL / TypeScript / Tailwind",
-    href: "https://shala-school-website.vercel.app",
-    linkLabel: "Live site",
+    links: [
+      { href: "https://github.com/sandeshsingh1/school-website", label: "GitHub" },
+      { href: "https://shala-school-website.vercel.app", label: "Live site" },
+    ],
   },
   {
     name: "Billing-Meter",
     description:
       "Multi-tenant usage metering for storage, API calls, and bandwidth — C++, Node, React, ML forecasts.",
     stack: "C++ / Node.js / React / MongoDB / Python ML / Docker",
-    href: "https://github.com/sandeshsingh1/Billing-Meter",
-    linkLabel: "GitHub",
+    links: [{ href: "https://github.com/sandeshsingh1/Billing-Meter", label: "GitHub" }],
   },
 ];
 
 export const skills = [
-  { group: "Frontend", items: "React / TypeScript / Vite / Realtime UX" },
-  { group: "Agents & ML", items: "LangGraph / Tooling · HITL / Eval harnesses / Whisper STT" },
-  { group: "Backend", items: "Node.js / TypeScript services / Python / WebSockets" },
-  { group: "Data & Infra", items: "DuckDB / MongoDB / Docker / Metering systems" },
+  { group: "Frontend", items: "React / Next.js / TypeScript / Vite" },
+  { group: "Desktop", items: "Electron / SQLite / macOS & Windows packaging" },
+  { group: "Backend", items: "Node.js / TypeScript / Python / PostgreSQL" },
+  { group: "AI", items: "LangGraph / HITL / evals / Whisper STT" },
+  { group: "Data", items: "DuckDB / MongoDB / Docker" },
 ];
 
 export const navLinks = [

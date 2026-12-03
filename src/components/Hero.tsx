@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { profile } from "../data/content";
 import { usePrefersReducedMotion } from "../hooks/usePrefersReducedMotion";
-import AgentTrace from "./AgentTrace";
 
 export default function Hero() {
   const reduced = usePrefersReducedMotion();
@@ -39,7 +38,7 @@ export default function Hero() {
             transition={{ duration: 0.45, delay: reduced ? 0 : 0.18 }}
           >
             <a className="btn-solid" href="#work">
-              View case studies
+              See the work
             </a>
             <div className="text-links">
               <a href={profile.linkedin} target="_blank" rel="noreferrer">
@@ -51,9 +50,6 @@ export default function Hero() {
               <a href={profile.emailHref}>Email</a>
             </div>
           </motion.div>
-        </div>
-        <div className="hero__trace">
-          <AgentTrace />
         </div>
       </div>
     </section>

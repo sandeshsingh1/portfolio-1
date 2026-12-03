@@ -7,8 +7,8 @@ export default function QueryDiagram() {
         Query panel
       </text>
 
-      <rect x="200" y="28" width="120" height="44" fill="none" stroke="var(--accent)" strokeWidth="1" />
-      <text x="260" y="55" textAnchor="middle" fontFamily="var(--font-mono), monospace" fontSize="11" fill="var(--accent)">
+      <rect x="200" y="28" width="120" height="44" fill="none" stroke="currentColor" strokeWidth="1.5" />
+      <text x="260" y="55" textAnchor="middle" fontFamily="var(--font-mono), monospace" fontSize="11" fill="currentColor">
         Plan mode
       </text>
 
